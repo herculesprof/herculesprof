@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:00c2a8&height=220&section=header&text=Hercules%20Ramos&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Professor%20%C2%B7%20Consultor%20de%20Tecnologia%20%C2%B7%20IA%20e%20Dados&descAlignY=58&descSize=18" alt="Hercules Ramos"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B0A75,50:A21CAF,100:E3202F&height=220&section=header&text=Hercules%20Ramos&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Professor%20%C2%B7%20Consultor%20de%20Tecnologia%20%C2%B7%20IA%20e%20Dados&descAlignY=58&descSize=18" alt="Hercules Ramos"/>
 </p>
 
 <p align="center">
@@ -126,5 +126,5 @@ Na FMU, também atuo como **professor de tempo parcial**, apoiando a Coordenaç�
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c2a8,50:1f6feb,100:0d1117&height=120&section=footer" alt="footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E3202F,50:A21CAF,100:3B0A75&height=120&section=footer" alt="footer"/>
 </p>
