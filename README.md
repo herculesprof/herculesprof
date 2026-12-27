@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/hercules-ramos"><img src="https://img.shields.io/badge/LinkedIn-hercules--ramos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:herculeslrdesign@gmail.com"><img src="https://img.shields.io/badge/Email-herculeslrdesign%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://img.shields.io/badge/Local-Santo%20Andr%C3%A9%2C%20SP-2ea44f?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Santo André, SP"/>
+  <a href="https://www.linkedin.com/in/hercules-ramos"><img src="assets/badges/linkedin.svg" alt="LinkedIn"/></a>
+  <a href="mailto:herculeslrdesign@gmail.com"><img src="assets/badges/email.svg" alt="Email"/></a>
+  <img src="assets/badges/local.svg" alt="Santo André, SP"/>
   <img src="https://komarev.com/ghpvc/?username=herculesprof&style=for-the-badge&color=1f6feb&label=VISITAS" alt="Visitas"/>
 </p>
 
@@ -80,12 +80,12 @@ Na FMU, também atuo como **professor de tempo parcial**, apoiando a Coordenaç�
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Google%20Workspace-4285F4?style=flat-square&logo=google&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white"/>
-  <img src="https://img.shields.io/badge/UX%2FUI-FF6F61?style=flat-square&logo=figma&logoColor=white"/>
+  <img src="assets/badges/pandas.svg" alt="Pandas"/>
+  <img src="assets/badges/numpy.svg" alt="NumPy"/>
+  <img src="assets/badges/jupyter.svg" alt="Jupyter"/>
+  <img src="assets/badges/google-workspace.svg" alt="Google Workspace"/>
+  <img src="assets/badges/canva.svg" alt="Canva"/>
+  <img src="assets/badges/ux-ui.svg" alt="UX/UI"/>
 </p>
 
 ---
@@ -110,10 +110,6 @@ Na FMU, também atuo como **professor de tempo parcial**, apoiando a Coordenaç�
   <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=herculesprof&theme=tokyonight" alt="Estatísticas"/>
   <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=herculesprof&theme=tokyonight" alt="Repositórios por linguagem"/>
   <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=herculesprof&theme=tokyonight" alt="Linguagens mais usadas em commits"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=herculesprof&theme=tokyonight&hide_border=true&locale=pt_BR" alt="GitHub Streak"/>
 </p>
 
 ---
